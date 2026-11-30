@@ -22,7 +22,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://reconworldlab.github.io/handquery/"
 Repository = "https://github.com/ReconWorldLab/handquery"
-Paper = "https://arxiv.org/abs/XXXX.XXXXX"
+Paper = "https://arxiv.org/pdf/2611.36369"
 
 [project.scripts]
 handquery-infer = "scripts.infer:main"

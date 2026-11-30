@@ -1,8 +1,3 @@
-<!-- =====================================================================
-     TODO BEFORE PUBLIC RELEASE:
-       Replace XXXX.XXXXX with your live arXiv paper ID (e.g. 2611.12345).
-     ===================================================================== -->
-
 <div align="center">
 
 # HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction
@@ -14,7 +9,7 @@
 
 <p>
   <a href="https://reconworldlab.github.io/handquery/"><img src="https://img.shields.io/badge/Project-Page-4f46e5?style=for-the-badge" alt="Project Page"></a>
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://arxiv.org/pdf/2611.36369"><img src="https://img.shields.io/badge/arXiv-2611.36369-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a>
   <a href="https://drive.google.com/file/d/1Bv7Tz0IYnniWy5PRP7HpRc1StZNCBQtm/view?usp=sharing"><img src="https://img.shields.io/badge/Checkpoints-Google_Drive-2563eb?style=for-the-badge&logo=googledrive&logoColor=white" alt="Checkpoints"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-059669?style=for-the-badge" alt="License"></a>
 </p>
@@ -262,7 +257,7 @@ If you find **HandQuery** useful for your research, please consider citing:
 @article{gu2026handquery,
   title   = {HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction},
   author  = {Gu, Yi and Chen, Xuanhua and Zeng, Yupei and Cao, Hanyang and Xu, Mingxi and Gao, Yukang and Zhou, Yangchen and Zhang, Fanghai and Zhang, Weiming and Wang, Jiaxu and Du, Kang and Shen, Zhengyang and Xu, Renjing},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2611.36369},
   year    = {2026}
 }
 ```
