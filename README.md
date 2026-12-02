@@ -10,6 +10,7 @@
 <p>
   <a href="https://reconworldlab.github.io/handquery/"><img src="https://img.shields.io/badge/Project-Page-4f46e5?style=for-the-badge" alt="Project Page"></a>
   <a href="https://arxiv.org/pdf/2611.36369"><img src="https://img.shields.io/badge/arXiv-2611.36369-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://huggingface.co/ReconWorldLab/HandQuery"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffd21e?style=for-the-badge" alt="Hugging Face"></a>
   <a href="https://drive.google.com/file/d/1Bv7Tz0IYnniWy5PRP7HpRc1StZNCBQtm/view?usp=sharing"><img src="https://img.shields.io/badge/Checkpoints-Google_Drive-2563eb?style=for-the-badge&logo=googledrive&logoColor=white" alt="Checkpoints"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-059669?style=for-the-badge" alt="License"></a>
 </p>
@@ -50,15 +51,22 @@ pip install -e .
 ## Checkpoints & MANO Assets
 
 ### 1. Pretrained Checkpoint
-Download `handquery_vitb.pt` from **[Google Drive](https://drive.google.com/file/d/1Bv7Tz0IYnniWy5PRP7HpRc1StZNCBQtm/view?usp=sharing)** and place it at:
+Download `handquery_vitb.pt` from **[Hugging Face](https://huggingface.co/ReconWorldLab/HandQuery)** or **[Google Drive](https://drive.google.com/file/d/1Bv7Tz0IYnniWy5PRP7HpRc1StZNCBQtm/view?usp=sharing)** and place it at:
 
 ```text
 checkpoints/handquery_vitb.pt
 ```
 
+Or download directly via the Hugging Face CLI:
+
+```bash
+pip install -U huggingface_hub
+hf download ReconWorldLab/HandQuery handquery_vitb.pt --local-dir checkpoints
+```
+
 | Model | Backbone | Window `T` | Slots / Hand | Download | DexYCB-MV MPVPE | HO3D-MV MPVPE | OakInk-MV MPVPE | ARCTIC-MV MPVPE | InterHand-MV MPVPE |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `handquery_vitb.pt` | ViT-B/16 + PRoPE | 48 | 778 | [Google Drive](https://drive.google.com/file/d/1Bv7Tz0IYnniWy5PRP7HpRc1StZNCBQtm/view?usp=sharing) | **4.38 mm** | **5.63 mm** | **5.26 mm** | **4.48 mm** | **3.68 mm** |
+| `handquery_vitb.pt` | ViT-B/16 + PRoPE | 48 | 778 | [Hugging Face](https://huggingface.co/ReconWorldLab/HandQuery) / [Google Drive](https://drive.google.com/file/d/1Bv7Tz0IYnniWy5PRP7HpRc1StZNCBQtm/view?usp=sharing) | **4.38 mm** | **5.63 mm** | **5.26 mm** | **4.48 mm** | **3.68 mm** |
 
 ### 2. MANO Hand Model (Required for 3D Mesh Fitting)
 Download `MANO_RIGHT.pkl` and `MANO_LEFT.pkl` from the [official MANO website](https://mano.is.tue.mpg.de/) and place them under `assets/mano/`:
